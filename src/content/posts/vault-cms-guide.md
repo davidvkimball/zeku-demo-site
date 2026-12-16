@@ -13,7 +13,7 @@ imageAlt: Astro and Obsidian logos stacked vertically with a "+" (plus) sign bet
 imageOG: true
 hideCoverImage: true
 hideTOC: false
-targetKeyword: vault cms
+targetKeyword: vault cms guide
 draft: false
 aliases:
   - astro-suite-vault-modular-guide
