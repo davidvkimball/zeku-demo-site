@@ -16,6 +16,8 @@ hideTOC: false
 targetKeyword: astro blog quick start
 draft: false
 ---
+![A gray wall](attachments/a-gray-wall.jpg)
+
 Welcome to Astro Modular! This quick start guide will  really get your blog running in minutes. Choose your preferred workflow [below](posts/getting-started.md#Choose%20Your%20Workflow). Enjoy the ride. See [Formatting Reference](posts/formatting-reference.md)![Music players in five colors](attachments/music-players-in-five-colors.jpg)
 
 ## Prerequisites & Installation
